@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Untuk Usi ❤️</title>
+  <style>
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background: linear-gradient(135deg, #ffd6e8, #fff1c1);
+      text-align: center;
+      padding: 30px;
+      color: #444;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 25px;
+      max-width: 500px;
+      margin: auto;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+    h1 {
+      color: #ff5fa2;
+      font-size: 2.2em;
+    }
+    .heart {
+      font-size: 40px;
+      animation: beat 1s infinite;
+    }
+    @keyframes beat {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+    button {
+      background: #ff5fa2;
+      border: none;
+      color: white;
+      padding: 12px 20px;
+      margin: 10px;
+      border-radius: 30px;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff2f89;
+      transform: scale(1.05);
+    }
+    #trickBtn {
+      position: relative;
+    }
+    .hidden {
+      display: none;
+      margin-top: 15px;
+      font-weight: bold;
+      color: #ff5fa2;
+    }
+  </style>
+</head>
+<body>
+  <!-- Musik Otomatis -->
+  <audio autoplay loop>
+    <source src="https://archive.org/download/SediaAkuSebelumHujan/Sedia%20Aku%20Sebelum%20Hujan.mp3" type="audio/mpeg">
+    Browser kamu tidak mendukung audio 😢
+  </audio>
+  <div class="card">
+    <h1>Hai Usi 💕</h1>
+    <div class="heart">❤️</div>
+    <p>
+      Katanya gravitasi bikin benda jatuh…<br>
+      tapi aku jatuhnya ke kamu 😳
+    </p>
+    <p>
+      Kalau kamu jadi WiFi,<br>
+      aku mau auto-connect seumur hidup 📶💘
+    </p>
+
+    <button onclick="alert('Aku sayang kamu, Usi 💖 Jangan lupa senyum ya hari ini 😘')">Klik kalau kamu lucu 😆</button>
+    <button id="trickBtn" onclick="moveButton()">Jangan klik ini 🙈</button>
+    <button onclick="showSecret()">Pesan Rahasia 🔒</button>
+
+    <div id="secret" class="hidden">Rahasianya cuma satu… aku nyaman banget sama kamu 🥰</div>
+  </div>
+
+  <script>
+    function moveButton() {
+      const btn = document.getElementById('trickBtn');
+      const x = Math.random() * 200 - 100;
+      const y = Math.random() * 200 - 100;
+      btn.style.transform = `translate(${x}px, ${y}px)`;
+    }
+
+    function showSecret() {
+      document.getElementById('secret').style.display = 'block';
+    }
+  </script>
+</body>
+</html>
